@@ -20,3 +20,5 @@ html{scroll-padding-top:0}
  #categories a{flex:0 0 auto;min-width:85px;padding:8px 10px}
 }
 @media(prefers-reduced-motion:reduce){#categories a{transition:none}}
+
+.contact-whatsapp{display:block;width:fit-content;margin:10px auto;color:#f4cf7e;font-size:14px;text-decoration:underline;text-underline-offset:4px}footer h2{padding:0 12px;overflow-wrap:break-word}
